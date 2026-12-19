@@ -749,7 +749,7 @@ body.edition .app:nth-child(2n) .icone { animation-direction: alternate-reverse;
   GLYPHE.tanks = '<rect x="20" y="52" width="56" height="22" rx="8" fill="{c}"/><circle cx="48" cy="46" r="13" fill="none" stroke="{c}" stroke-width="6"/><path d="M48 46 H82" stroke="{c}" stroke-width="6" stroke-linecap="round"/>';
   GLYPHE.openfront = '<circle cx="46" cy="46" r="26" fill="none" stroke="{c}" stroke-width="5"/><ellipse cx="46" cy="46" rx="11" ry="26" fill="none" stroke="{c}" stroke-width="4"/><path d="M20 46 H72 M26 33 H66 M26 59 H66" stroke="{c}" stroke-width="3.5" stroke-linecap="round"/><path d="M52 80 L78 54 M78 54 V70 M78 54 H62" stroke="{c}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>';
   GLYPHE.pdfae = '<path d="M26 14 H54 L70 30 V80 A4 4 0 0 1 66 84 H26 A4 4 0 0 1 22 80 V18 A4 4 0 0 1 26 14 Z" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/><path d="M54 14 V30 H70" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/><rect x="29" y="46" width="34" height="22" rx="3" fill="{c}"/><path d="M35 54 H57 M35 60 H50" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>';
-  GLYPHE.pointo = '<path d="M20 50 L33 64 L53 29 C58 19 72 21 69 32 C66 42 55 44 47 40" transform="translate(-4 -6)" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="68" cy="68" r="6" fill="#ff4d4d"/>';
+  GLYPHE.pointo = '<g transform="translate(48 49) scale(1.22) translate(-32 -29)"><path d="M13 33 L24 45 L41 17 C45 9 57 10 55 19 C53 27 44 29 37 26" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="44" r="4.5" fill="#ff4d4d"/></g>';
   GLYPHE.talk = '<path d="M22 28 H74 A8 8 0 0 1 82 36 V58 A8 8 0 0 1 74 66 H48 L34 80 V66 H22 A8 8 0 0 1 14 58 V36 A8 8 0 0 1 22 28 Z" fill="none" stroke="{c}" stroke-width="6" stroke-linejoin="round"/><circle cx="34" cy="47" r="4" fill="{c}"/><circle cx="48" cy="47" r="4" fill="{c}"/><circle cx="62" cy="47" r="4" fill="{c}"/>';
   function svgIcone(app) {
     var s = STYLE[app.id], g = 'g' + app.id;
@@ -1787,7 +1787,7 @@ body.edition .app:nth-child(2n) .icone { animation-direction: alternate-reverse;
   });
 
   // ---- Mises à jour : version publiée (version.json), comme pour C02 Naval ----
-  var APP_VERSION = '1.3.15';
+  var APP_VERSION = '1.3.16';
   var CLE_MAJ = 'c02-maj-tentee';
   var bandeau = document.getElementById('maj-bandeau'), msgMaj = document.getElementById('msg-maj');
   document.getElementById('version-app').textContent = APP_VERSION;
